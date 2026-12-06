@@ -1,0 +1,24 @@
+{
+  "name": "supernote-planner",
+  "version": "1.1.4",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "build": "bash scripts/package.sh"
+  },
+  "dependencies": {
+    "ical.js": "2.2.1",
+    "moment-timezone": "0.6.0",
+    "react": "19.0.0",
+    "react-native": "0.79.2",
+    "sn-plugin-lib": "0.2.3"
+  },
+  "devDependencies": {
+    "@react-native-community/cli": "18.0.0",
+    "@react-native-community/cli-platform-android": "18.0.0",
+    "@react-native/babel-preset": "0.79.2",
+    "@react-native/metro-config": "0.79.2",
+    "prettier": "3.6.2",
+    "react-test-renderer": "19.0.0"
+  }
+}

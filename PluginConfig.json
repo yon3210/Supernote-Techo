@@ -1,0 +1,13 @@
+{
+  "name": "手帳",
+  "pluginKey": "SupernotePlanner",
+  "pluginID": "snplannerday001a",
+  "jsMainPath": "index",
+  "iconPath": "/icon.png",
+  "desc": "Techo（非公式の個人開発プラグイン）。カレンダーの予定を読み、月・週・日の手帳ノートに標準ペンで書き込めます。",
+  "versionName": "1.1.4",
+  "versionCode": "67",
+  "uses-permissions": ["plugin.permission.INTERNET", "plugin.permission.FILE:READ", "plugin.permission.FILE:WRITE", "plugin.permission.FILE:DELETE"],
+  "reactPackages": ["jp.planner.nomad.PlannerPackage"],
+  "nativeCodePackage": "/app.npk"
+}
