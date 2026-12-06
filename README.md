@@ -14,8 +14,6 @@ Supernote Nomad（A6 X2）用の、日本語の電子手帳プラグインです
   <img src="images/daily.png" width="32%" alt="日次ノート（Daily）。左に暦と1日の予定、右の方眼に手書きのメモ">
 </p>
 
-<p align="center"><sub>画像の予定と筆跡は、紹介用に作った架空のものです。</sub></p>
-
 <p align="center">
   <a href="https://github.com/yon3210/Supernote-Techo/releases/download/v1.1.4/Techo-1.1.4.snplg"><img src="https://img.shields.io/badge/Techo%20v1.1.4%20%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-2ea44f?style=flat-square" height="40" alt="Techo v1.1.4 をダウンロード"></a>
 </p>
