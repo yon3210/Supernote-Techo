@@ -2,6 +2,10 @@
 
 **デジタルの予定と、手書きの手帳をひとつに。**
 
+[![Release: v1.1.4 beta](https://img.shields.io/badge/Release-v1.1.4%20beta-blue)](https://github.com/yon3210/Supernote-Techo/releases/tag/v1.1.4)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![Device: Nomad](https://img.shields.io/badge/Device-Nomad-gray)](#対象)
+
 Supernote Nomad（A6 X2）用の、日本語の電子手帳プラグインです。カレンダー（ICS）の予定を読み込み、月間・週間・日次の手帳ノートを作ります。予定のすぐ横に、標準のペンでそのまま書き込めます。
 
 <p align="center">
@@ -11,6 +15,16 @@ Supernote Nomad（A6 X2）用の、日本語の電子手帳プラグインです
 </p>
 
 <p align="center"><sub>画像の予定と筆跡は、紹介用に作った架空のものです。</sub></p>
+
+<p align="center">
+  <a href="https://github.com/yon3210/Supernote-Techo/releases/download/v1.1.4/Techo-1.1.4.snplg"><img src="https://img.shields.io/badge/Techo%20v1.1.4%20%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-2ea44f?style=flat-square" height="40" alt="Techo v1.1.4 をダウンロード"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/yon3210/Supernote-Techo/releases">リリース一覧</a>
+</p>
+
+<p align="center">無料・オープンソース | Nomad専用 | 日本語</p>
 
 > **非公式の個人開発プラグインです。** Supernote を開発・販売する Ratta とは関係がなく、同社の公式製品・サポート対象ではありません。
 
